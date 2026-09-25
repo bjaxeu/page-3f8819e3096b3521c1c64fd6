@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.let-s.cn/sitemap.xml
